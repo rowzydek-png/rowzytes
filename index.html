@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050b18"><title>LAGA ROWZY — Official Community</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap nav">
+ <a class="brand" href="#home"><img src="assets/logo-laga-rowzy.png" alt="Logo LAGA KING ROWZY"><span>LAGA ROWZY</span></a>
+ <button class="menu" id="menuBtn" aria-label="Buka menu">☰</button>
+ <nav id="nav">
+  <a href="#home">HOME</a><a href="#players">PLAYER SEARCH</a><a href="#tiers">PLAYER TIER</a><a href="#events">EVENT</a>
+  <a href="#rules">RULES</a><a href="#updates">ANNOUNCEMENT</a><a href="#cs">CUSTOMER SERVICE</a><a href="#contact">CONTACT</a>
+ </nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+ <span class="eyebrow">OFFICIAL COMMUNITY WEBSITE</span><br>
+ <img class="hero-logo" src="assets/logo-laga-rowzy.png" alt="LAGA KING ROWZY">
+ <h1>WELCOME TO <span>LAGA ROWZY</span></h1>
+ <p>Tempat player mencari informasi komunitas, melihat direktori player, mengenal tier, dan mendapatkan pengumuman resmi LAGA ROWZY.</p>
+ <div class="actions"><a class="btn" href="#players">SEARCH PLAYER</a><a class="btn secondary" href="#cs">CUSTOMER SERVICE</a></div>
+ <p style="font-size:10px;letter-spacing:2px;margin-top:22px">TRUSTED SINCE 2025</p>
+</div></section>
+
+<section id="players"><div class="wrap">
+ <div class="section-head"><small>PLAYER DIRECTORY</small><h2>PLAYER DATABASE</h2><p>Cari nama player yang terdaftar. Gunakan filter tier untuk mempersempit hasil.</p></div>
+ <div class="searchbar"><input id="playerSearch" placeholder="Cari nama player..." autocomplete="off"><button class="btn" id="clearSearch">RESET</button></div>
+ <div class="tier-filter" id="tierFilters">
+  <button class="chip active" data-tier="ALL">SEMUA</button><button class="chip" data-tier="S+ ROWZY">S+ ROWZY</button>
+  <button class="chip" data-tier="S">S</button><button class="chip" data-tier="A+">A+</button>
+  <button class="chip" data-tier="A">A</button><button class="chip" data-tier="B">B</button><button class="chip" data-tier="C">C</button>
+ </div>
+ <div class="player-grid" id="playerResults"></div>
+</div></section>
+
+<section id="tiers"><div class="wrap">
+ <div class="section-head"><small>PLAYER RANKING</small><h2>PLAYER TIER</h2><p>Kategori tier resmi yang digunakan dalam direktori LAGA ROWZY.</p></div>
+ <div class="tier-grid">
+  <div class="tier splus"><b>S+</b><small>ROWZY</small></div><div class="tier s"><b>S</b><small>PLAYER TIER</small></div>
+  <div class="tier aplus"><b>A+</b><small>PLAYER TIER</small></div><div class="tier a"><b>A</b><small>PLAYER TIER</small></div>
+  <div class="tier b"><b>B</b><small>PLAYER TIER</small></div><div class="tier c"><b>C</b><small>PLAYER TIER</small></div>
+ </div>
+</div></section>
+
+<section id="events"><div class="wrap">
+ <div class="section-head"><small>COMMUNITY UPDATE</small><h2>EVENT CENTER</h2><p>Informasi kegiatan dan agenda komunitas. Periksa ketentuan resmi melalui admin.</p></div>
+ <div class="grid" id="eventCards">
+  <article class="card"><span class="tag">EVENT INFO</span><h3>WIN STREAK ROWZY 💠</h3><p>Informasi event komunitas dan pembaruan jadwal akan diumumkan melalui kanal resmi.</p><div class="notice">Status: cek pengumuman terbaru dari admin.</div></article>
+  <article class="card"><span class="tag">PLAYER COMMUNITY</span><h3>WIN STREAK PLAYER ROWZY 💠</h3><p>Informasi aktivitas komunitas player akan ditampilkan di bagian ini.</p><div class="notice">Status: cek pengumuman terbaru dari admin.</div></article>
+ </div>
+</div></section>
+
+<section id="rules"><div class="wrap">
+ <div class="section-head"><small>COMMUNITY GUIDELINES</small><h2>RULES</h2><p>Pedoman komunikasi dan keamanan komunitas.</p></div>
+ <div class="card"><ul class="rule-list">
+  <li>Hormati sesama anggota dan admin.</li><li>Pastikan identitas pihak yang dihubungi benar.</li>
+  <li>Jangan membagikan data pribadi anggota tanpa izin.</li><li>Hindari spam, penipuan, dan penyebaran informasi palsu.</li>
+  <li>Hubungi Customer Service jika membutuhkan bantuan atau klarifikasi.</li>
+ </ul></div>
+</div></section>
+
+<section id="updates"><div class="wrap">
+ <div class="section-head"><small>OFFICIAL NEWS</small><h2>ANNOUNCEMENT</h2><p>Pengumuman terbaru dari pengelola komunitas.</p></div>
+ <div class="card" id="announcementList"><div class="empty">Belum ada pengumuman. Update akan ditampilkan di sini.</div></div>
+</div></section>
+
+<section id="cs"><div class="wrap">
+ <div class="section-head"><small>HELP CENTER</small><h2>CUSTOMER SERVICE</h2><p>Hubungi admin untuk pertanyaan, laporan, dan klarifikasi informasi komunitas.</p></div>
+ <div class="contact-grid">
+  <div class="card contact-card"><div><span class="tag">ADMIN 01</span><h3>ROWZY</h3><p>Customer Service</p></div><a class="btn" href="https://wa.me/6283162228893" target="_blank" rel="noopener">CHAT ADMIN ↗</a></div>
+  <div class="card contact-card"><div><span class="tag">ADMIN 02</span><h3>NOIR</h3><p>Customer Service</p></div><a class="btn" href="https://wa.me/6283162228893" target="_blank" rel="noopener">CHAT ADMIN ↗</a></div>
+ </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+ <div class="section-head"><small>STAY CONNECTED</small><h2>CONTACT & COMMUNITY</h2><p>Ikuti saluran resmi untuk melihat informasi terbaru.</p></div>
+ <div class="card" style="text-align:center"><span class="tag">WHATSAPP CHANNEL</span><h3>SALURAN LAGA ROWZY</h3><p>Update dan informasi komunitas LAGA ROWZY.</p>
+ <a class="btn" href="https://whatsapp.com/channel/0029VbCVAxwDuMRderTD5X24" target="_blank" rel="noopener">JOIN WHATSAPP CHANNEL ↗</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><img src="assets/logo-laga-rowzy.png" alt="LAGA ROWZY"><div><b style="color:#fff;letter-spacing:2px">LAGA ROWZY</b></div><div>TRUSTED SINCE 2025 · OFFICIAL COMMUNITY WEBSITE</div><p>© 2026 LAGA ROWZY</p><a href="admin.html">Admin access</a></div></footer>
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body></html>
